@@ -69,6 +69,7 @@ You can't break the layout from this form. If something looks wrong, tell Tim, w
 ## Notes on the configuration
 
 - **Rich text is stored as HTML.** `.pages.yml` sets `format: html` on the About field (the default is Markdown), so `About.astro` shows it with `set:html`. The HTML isn't sanitized, because only trusted people can edit.
+- **Tile layout adjusts to the number of tiles.** `Tiles.astro` uses one row for 1–3 tiles, 2 × 2 for 4, and rows of 3 for 5 or more, with a short last row centered. On phones the tiles stack.
 - **No images inside the About text.** Pages CMS writes image paths as `/images/...`, which would miss the `/editable-single-page` sub-path. The portrait field goes through `withBase()`, so it works.
 
 ## Moving to the root path or a custom domain
