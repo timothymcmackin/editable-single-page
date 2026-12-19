@@ -28,6 +28,14 @@ content:
         options:
           format: html
           media: false
+      - name: services_heading
+        label: Services heading
+        type: string
+      - name: services
+        label: Services
+        type: string
+        list: true
+        description: One service per line. Add, remove, or drag to reorder.
       - name: tiles
         label: Tiles
         type: object

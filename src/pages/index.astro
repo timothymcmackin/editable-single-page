@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import About from '../components/About.astro';
+import Services from '../components/Services.astro';
 import Tiles from '../components/Tiles.astro';
 import Footer from '../components/Footer.astro';
 // All editable content. Pages CMS edits this file (see .pages.yml).
@@ -12,6 +13,7 @@ import home from '../data/home.json';
   <Hero name={home.name} tagline={home.tagline} portrait={home.portrait} />
   <main>
     <About html={home.about} />
+    <Services heading={home.services_heading} services={home.services} />
     <Tiles tiles={home.tiles} />
   </main>
   <Footer text={home.footer} />

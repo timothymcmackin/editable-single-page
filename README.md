@@ -24,7 +24,7 @@ The page includes `<meta name="robots" content="noindex">` to keep the demo out 
 | `public/images/` | Images, including the portrait. Uploads from Pages CMS go here. |
 | `src/pages/index.astro` | The page. It imports `home.json` and passes the data to the components. |
 | `src/layouts/Base.astro` | HTML shell and global styles (colors, fonts) |
-| `src/components/` | `Hero` (portrait, name, tagline), `About` (rich text), `Tiles` and `Tile` (card grid), `Footer` |
+| `src/components/` | `Hero` (portrait, name, tagline), `About` (rich text), `Services` (bulleted list), `Tiles` and `Tile` (card grid), `Footer` |
 | `src/lib/url.ts` | `withBase()`, which adds the site's sub-path to image paths |
 | `.pages.yml` | Pages CMS config: which file and fields the editor sees |
 | `.github/workflows/deploy.yml` | Builds and deploys on every push to `main` |
@@ -57,7 +57,8 @@ npm run preview    # serves dist/
    - **Name** and **Tagline**: the large heading and the line under it.
    - **Portrait photo**: click it to upload a new photo. A square photo works best.
    - **About text**: type as you would in an email. Use the toolbar for bold, italics, links and lists.
-   - **Tiles**: the cards below the About text. Click **Add** for a new card, the trash icon to remove one, or drag a card to reorder.
+   - **Services heading** and **Services**: the bulleted list under the About text. Each service is its own box. Click **Add** for a new one, the trash icon to remove one, or drag to reorder.
+   - **Tiles**: the cards below the services list. Click **Add** for a new card, the trash icon to remove one, or drag a card to reorder.
    - **Footer text**: the small line at the bottom of the page.
 1. Click **Save**.
 1. Wait 1–2 minutes, then refresh the website to see your change.
