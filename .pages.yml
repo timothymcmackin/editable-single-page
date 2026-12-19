@@ -48,6 +48,22 @@ content:
           - name: text
             label: Text
             type: text
+      - name: contact_heading
+        label: Contact heading
+        type: string
+      - name: contact_text
+        label: Contact text
+        type: text
+      - name: booking_label
+        label: Scheduling button text
+        type: string
+      - name: booking_url
+        label: Scheduling link
+        type: string
+        description: The full web address of your scheduling page, starting with https://
+        pattern:
+          regex: '^https?://\S+$'
+          message: Enter a full web address that starts with https://
       - name: footer
         label: Footer text
         type: string

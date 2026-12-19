@@ -1,0 +1,58 @@
+---
+interface Props {
+  heading: string;
+  text: string;
+  /** Text on the button. */
+  label: string;
+  /** Scheduling page on another site. */
+  url: string;
+}
+const { heading, text, label, url } = Astro.props;
+---
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>{heading}</h2>
+    <p>{text}</p>
+    <a class="button" href={url} target="_blank" rel="noopener">
+      {label}<span class="visually-hidden"> (opens in a new tab)</span>
+    </a>
+  </div>
+</section>
+
+<style>
+  .contact {
+    background: var(--accent-soft);
+    padding: 3rem 0;
+  }
+  h2 {
+    font-size: 1.8rem;
+    margin: 0 0 1rem;
+  }
+  p {
+    max-width: 40rem;
+    font-size: 1.1rem;
+    margin: 0 0 1.5rem;
+  }
+  .button {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.8rem 1.5rem;
+    border-radius: 999px;
+  }
+  .button:hover,
+  .button:focus-visible {
+    background: #3d6255;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>

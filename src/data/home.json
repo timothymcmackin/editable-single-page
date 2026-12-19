@@ -24,5 +24,9 @@
       "text": "I offer sessions over a secure video chat service."
     }
   ],
+  "contact_heading": "Contact me",
+  "contact_text": "Placeholder text: The first step is a free 15-minute conversation to see whether we are a good fit. Use the scheduling page to pick a time that works for you.",
+  "booking_label": "Schedule an initial conversation",
+  "booking_url": "https://example.com/schedule",
   "footer": "Demo site · hello@example.com · © 2026"
 }
