@@ -2,7 +2,7 @@
   "name": "Sam Sample",
   "tagline": "Example Counseling — a demo site with placeholder text",
   "portrait": "/images/portrait.svg",
-  "about": "<p>Hello, world! This is a <strong>sample page</strong> for trying out the site editor. Sam Sample is a made-up person, and nothing here describes a real therapist.</p><p>Try changing this text, replacing the photo, or adding a tile. Then click <strong>Save</strong> and refresh the site a minute or two later to see your change.</p>",
+  "about": "<p>Hello, world! This is a <strong>sample page</strong> for trying out the site editor. Sam Sample is a made-up person, and nothing here describes a real therapist.</p><p>Try changing this text, replacing the photo, or adding a tile. Then click <strong>Save</strong> and refresh the site a minute or two later to see your change. Changes are automatically published to the GitHub source code after you click save.</p>",
   "services_heading": "Services",
   "services": [
     "Individual counseling for adults",
