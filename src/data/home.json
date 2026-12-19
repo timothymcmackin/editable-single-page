@@ -13,15 +13,15 @@
   "tiles": [
     {
       "heading": "Individual therapy",
-      "text": "Placeholder text for a short description of one-on-one sessions."
+      "text": "I offer one-on-one therapy in multiple modalities."
     },
     {
       "heading": "Couples",
-      "text": "Placeholder text for a short description of sessions for partners."
+      "text": "Placeholder text for a short description of sessions for partners, including sessions with both partners and with each partner individually."
     },
     {
       "heading": "Telehealth",
-      "text": "Placeholder text for a short description of video sessions."
+      "text": "I offer sessions over a secure video chat service."
     }
   ],
   "footer": "Demo site · hello@example.com · © 2026"
