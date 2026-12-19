@@ -1,0 +1,45 @@
+# Pages CMS configuration: https://pagescms.org/docs/configuration/
+# The therapist sees one entry, "Home page", with the fields below.
+media:
+  input: public/images
+  output: /images
+content:
+  - name: home
+    label: Home page
+    type: file
+    path: src/data/home.json
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+        description: One short line under your name.
+      - name: portrait
+        label: Portrait photo
+        type: image
+        description: A square photo works best.
+      - name: about
+        label: About text
+        type: rich-text
+        # Store HTML (default is Markdown) so the site can show it directly.
+        # Images are turned off here because their paths would miss the site's sub-path.
+        options:
+          format: html
+          media: false
+      - name: tiles
+        label: Tiles
+        type: object
+        list: true
+        description: The cards below the About text. Add, remove, or drag to reorder.
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: footer
+        label: Footer text
+        type: string

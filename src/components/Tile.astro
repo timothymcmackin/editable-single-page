@@ -1,0 +1,30 @@
+---
+interface Props {
+  heading: string;
+  text: string;
+}
+const { heading, text } = Astro.props;
+---
+
+<article class="tile">
+  <h3>{heading}</h3>
+  <p>{text}</p>
+</article>
+
+<style>
+  .tile {
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+    border-top: 4px solid var(--accent);
+  }
+  h3 {
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem;
+  }
+  p {
+    margin: 0;
+    color: var(--muted);
+  }
+</style>

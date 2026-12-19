@@ -1,0 +1,23 @@
+---
+import Tile from './Tile.astro';
+
+interface Props {
+  tiles: { heading: string; text: string }[];
+}
+const { tiles } = Astro.props;
+---
+
+<section class="container">
+  <div class="grid">
+    {tiles.map((tile) => <Tile heading={tile.heading} text={tile.text} />)}
+  </div>
+</section>
+
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.25rem;
+    padding: 2rem 0 3.5rem;
+  }
+</style>

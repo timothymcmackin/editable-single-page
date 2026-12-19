@@ -1,0 +1,20 @@
+---
+interface Props {
+  text: string;
+}
+const { text } = Astro.props;
+---
+
+<footer>
+  <div class="container">{text}</div>
+</footer>
+
+<style>
+  footer {
+    border-top: 1px solid #e2ded8;
+    padding: 1.5rem 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    text-align: center;
+  }
+</style>

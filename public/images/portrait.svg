@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="t">
+  <title id="t">Illustrated placeholder portrait of a smiling person</title>
+  <rect width="400" height="400" fill="#cfe0d8"/>
+  <circle cx="320" cy="80" r="60" fill="#e4eee9"/>
+  <!-- hair, back -->
+  <path d="M110 190 C100 90 300 90 290 190 L300 300 L100 300 Z" fill="#5a3d2b"/>
+  <!-- shoulders / sweater -->
+  <path d="M70 400 C80 310 140 285 200 285 C260 285 320 310 330 400 Z" fill="#4f7a6b"/>
+  <path d="M170 288 L200 330 L230 288 Z" fill="#f1c9a5"/>
+  <!-- neck -->
+  <rect x="178" y="240" width="44" height="55" rx="18" fill="#e8b48f"/>
+  <!-- face -->
+  <ellipse cx="200" cy="190" rx="70" ry="82" fill="#f1c9a5"/>
+  <!-- ears -->
+  <ellipse cx="131" cy="195" rx="10" ry="16" fill="#e8b48f"/>
+  <ellipse cx="269" cy="195" rx="10" ry="16" fill="#e8b48f"/>
+  <!-- hair, front -->
+  <path d="M128 175 C125 110 175 95 210 105 C250 112 278 140 272 180 C250 150 215 135 175 140 C155 145 140 158 128 175 Z" fill="#5a3d2b"/>
+  <!-- eyes -->
+  <ellipse cx="174" cy="195" rx="7" ry="8" fill="#2f3437"/>
+  <ellipse cx="226" cy="195" rx="7" ry="8" fill="#2f3437"/>
+  <path d="M160 178 Q174 170 188 178" stroke="#5a3d2b" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M212 178 Q226 170 240 178" stroke="#5a3d2b" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M200 205 Q194 222 202 226" stroke="#d49a74" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- cheeks -->
+  <circle cx="160" cy="225" r="11" fill="#eba68a" opacity="0.5"/>
+  <circle cx="240" cy="225" r="11" fill="#eba68a" opacity="0.5"/>
+  <!-- smile -->
+  <path d="M176 238 Q200 258 224 238" stroke="#a0574a" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

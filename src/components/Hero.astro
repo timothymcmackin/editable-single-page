@@ -1,0 +1,60 @@
+---
+import { withBase } from '../lib/url';
+
+interface Props {
+  name: string;
+  tagline: string;
+  portrait: string;
+}
+const { name, tagline, portrait } = Astro.props;
+---
+
+<header class="hero">
+  <div class="container inner">
+    <img class="portrait" src={withBase(portrait)} alt={`Portrait of ${name}`} width="220" height="220" />
+    <div>
+      <h1>{name}</h1>
+      <p class="tagline">{tagline}</p>
+    </div>
+  </div>
+</header>
+
+<style>
+  .hero {
+    background: var(--accent-soft);
+    padding: 3.5rem 0;
+  }
+  .inner {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+  }
+  .portrait {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid var(--surface);
+    flex-shrink: 0;
+  }
+  h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0 0 0.5rem;
+  }
+  .tagline {
+    font-size: 1.2rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  @media (max-width: 640px) {
+    .inner {
+      flex-direction: column;
+      text-align: center;
+      gap: 1.5rem;
+    }
+    .portrait {
+      width: 160px;
+      height: 160px;
+    }
+  }
+</style>
