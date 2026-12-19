@@ -58,7 +58,7 @@ npm run preview    # serves dist/
    - **Portrait photo**: click it to upload a new photo. A square photo works best.
    - **About text**: type as you would in an email. Use the toolbar for bold, italics, links and lists.
    - **Services heading** and **Services**: the bulleted list under the About text. Each service is its own box. Click **Add** for a new one, the trash icon to remove one, or drag to reorder.
-   - **Modalities**: the cards below the services list. Click **Add** for a new card, the trash icon to remove one, or drag a card to reorder.
+   - **Modalities heading** and **Modalities**: the heading and cards below the services list. Click **Add** for a new card, the trash icon to remove one, or drag a card to reorder.
    - **Contact heading**, **Contact text**, **Scheduling button text** and **Scheduling link**: the "Contact me" section below the tiles. The button opens the scheduling link in a new tab. Paste the full address of your scheduling page, starting with `https://`.
    - **Footer text**: the small line at the bottom of the page.
 1. Click **Save**.

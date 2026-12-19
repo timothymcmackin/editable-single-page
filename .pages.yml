@@ -36,6 +36,9 @@ content:
         type: string
         list: true
         description: One service per line. Add, remove, or drag to reorder.
+      - name: modalities_heading
+        label: Modalities heading
+        type: string
       - name: modalities
         label: Modalities
         type: object
