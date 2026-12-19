@@ -9,7 +9,7 @@ Live site: https://timothymcmackin.github.io/editable-single-page/
 - **Never add real information about the therapist** (name, photo, contact details, credentials) unless the user explicitly says the therapist approved it. Placeholder content only.
 - **Pull before editing.** The therapist's Pages CMS saves commit directly to `main`. Run `git pull --ff-only` before you change anything.
 - **Keep the Pages CMS setup simple.** The editor sees a single "Home page" entry. Don't add collections, extra files, or complex field types unless asked.
-- **Keep `src/data/home.json` and `.pages.yml` in sync.** Every key in `home.json` needs a matching field `name` in `.pages.yml`, and the reverse. If you rename a key, change both files and every use in `src/`, then push them together. Field `label`s are what the therapist sees; data keys are internal names.
+- **Keep `src/data/home.json` and `.pages.yml` in sync.** Every key in `home.json` needs a matching field `name` in `.pages.yml`, and the reverse. If you rename a key, change both files and every use in `src/`, then push them together. Field `label`s are what the therapist sees (the tiles show as **Modalities**); data keys are internal names.
 - **Update `README.md` in the same change**, including the therapist's editing guide when fields change.
 - Don't commit or push unless the user asks.
 

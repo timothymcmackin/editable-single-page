@@ -37,7 +37,7 @@ content:
         list: true
         description: One service per line. Add, remove, or drag to reorder.
       - name: modalities
-        label: Tiles
+        label: Modalities
         type: object
         list: true
         description: The cards below the services list. Add, remove, or drag to reorder.
